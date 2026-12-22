@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Enfermeira Selma — Amostra</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#b91226"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fff5f5;color:#3a0d14;padding-bottom:92px}
+.banner{background:#7f0d1d;color:#fff;text-align:center;padding:10px;font-weight:700;font-size:14px}
+header{background:linear-gradient(160deg,#c8102e,#8f0f22);color:#fff;padding:28px 20px 34px;border-radius:0 0 34px 34px;text-align:center;position:relative;overflow:hidden}
+header .deco{font-size:26px;letter-spacing:8px}
+.cross{width:92px;height:92px;background:#fff;border-radius:50%;margin:12px auto;display:grid;place-items:center;font-size:54px;color:#c8102e;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{margin:6px 0 4px;font-size:34px}header p{margin:0;opacity:.95}
+main{max-width:560px;margin:auto;padding:18px}
+.card{background:#fff;border:2px solid #ffd7dc;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 8px 24px rgba(160,20,40,.08)}
+h2{color:#a30f27;margin:0 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.svc{background:#fff0f2;border:1px solid #ffc9d1;border-radius:18px;padding:16px;text-align:center;font-weight:700}
+.svc span{display:block;font-size:34px;margin-bottom:6px}
+.btn{display:block;width:100%;border:0;background:#c8102e;color:#fff;padding:16px;border-radius:16px;font-size:17px;font-weight:800;cursor:pointer;margin-top:12px}
+.btn2{background:#fff;color:#c8102e;border:2px solid #c8102e}
+input,select,textarea{width:100%;padding:14px;border:2px solid #f3b8c1;border-radius:14px;margin:6px 0 12px;font-size:16px;background:#fff}
+label{font-weight:700;font-size:14px}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #ffd7dc;display:flex;z-index:9}
+nav button{flex:1;background:none;border:0;padding:10px 2px;font-size:11px;font-weight:700;color:#7a3a44;cursor:pointer}
+nav button b{display:block;font-size:22px}nav button.on{color:#c8102e}
+.sec{display:none}.sec.on{display:block}
+pre{white-space:pre-wrap;background:#fff0f2;padding:14px;border-radius:14px}
+table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ffe0e4;text-align:left;font-size:14px}
+.tag{display:inline-block;background:#ffe3e8;color:#a30f27;border-radius:99px;padding:4px 10px;font-weight:700;font-size:12px}
+</style></head><body>
+<div class="banner">🌸 Amostra para aprovação 🧸</div>
+<header><div class="deco">🧸 🌼 🧸 🌸 🧸</div><div class="cross">✚</div><h1>Enfermeira Selma</h1><p>Cuidado domiciliar com carinho em Avaré 🌷</p></header>
+<main>
+<section class="sec on" id="inicio"><div class="card"><h2>🧸 Bem-vindo(a)!</h2><p>Atendimento de enfermagem em casa, com carinho, respeito e profissionalismo. Agende uma visita pelo aplicativo e receba tudo organizado. 🌸</p><button class="btn" onclick="go('agendar')">🌼 Agendar Visita</button><button class="btn btn2" id="install">Instalar amostra</button></div>
+<div class="card"><h2>🌷 Serviços em destaque</h2><div class="grid"><div class="svc"><span>🩹</span>Curativos</div><div class="svc"><span>💊</span>Medicação</div><div class="svc"><span>🧸</span>Acompanhamento</div><div class="svc"><span>🌙</span>Plantão domiciliar</div></div></div></section>
+
+<section class="sec" id="servicos"><div class="card"><h2>🌸 Serviços</h2><div class="grid">
+<div class="svc"><span>🩹</span>Curativos</div><div class="svc"><span>💊</span>Administração de medicação</div>
+<div class="svc"><span>🩺</span>Aferição de pressão e glicemia</div><div class="svc"><span>🧸</span>Acompanhamento de paciente</div>
+<div class="svc"><span>🌙</span>Plantão domiciliar</div><div class="svc"><span>👵</span>Cuidado com idosos</div>
+<div class="svc"><span>🛏️</span>Pós-operatório</div><div class="svc"><span>🌼</span>Banho e higiene assistida</div></div>
+<p>Valores sob consulta, conforme a necessidade de cada paciente. 🌷</p><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
+
+<section class="sec" id="agendar"><div class="card"><h2>🌼 Agendar Visita</h2>
+<label>Seu nome</label><input id="nome" placeholder="Nome completo">
+<label>WhatsApp</label><input id="fone" placeholder="(14) 9xxxx-xxxx">
+<label>Nome do paciente</label><input id="paciente" placeholder="Quem vai receber o cuidado">
+<label>Serviço</label><select id="servico"><option>Curativo</option><option>Medicação</option><option>Acompanhamento</option><option>Plantão domiciliar</option><option>Cuidado com idoso</option><option>Pós-operatório</option><option>Outro</option></select>
+<label>Endereço</label><input id="endereco" placeholder="Rua, número, bairro — Avaré">
+<label>Data e horário desejados</label><input id="quando" placeholder="Ex.: amanhã às 9h">
+<label>Observação</label><textarea id="obs" rows="3" placeholder="Conte um pouco da necessidade"></textarea>
+<button class="btn" onclick="preview()">Enviar pedido 🧸</button><div id="out"></div></div></section>
+
+<section class="sec" id="como"><div class="card"><h2>🌷 Como Funciona</h2><p>1️⃣ Você agenda pelo aplicativo 🌸<br><br>2️⃣ O pedido chega organizado no WhatsApp da Enfermeira Selma 🧸<br><br>3️⃣ Ela confirma horário e valor com você 🌼<br><br>4️⃣ Atendimento em casa, com carinho e profissionalismo ❤️</p></div></section>
+
+<section class="sec" id="contato"><div class="card"><h2>🧸 Contato</h2><p>Enfermeira Selma — cuidado domiciliar em Avaré 🌸</p><p>O WhatsApp oficial entra na versão completa do aplicativo. Nesta amostra, use a aba Agendar Visita para testar como o pedido chega.</p><button class="btn" onclick="go('agendar')">Agendar Visita</button></div></section>
+
+<section class="sec" id="admin"><div class="card" id="pinbox"><h2>🔐 Administração</h2><p>Área da Enfermeira Selma 🌸</p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="PIN de demonstração"><button class="btn" onclick="unlock()">Entrar</button><p id="pinerr"></p></div>
+<div id="panel" style="display:none">
+<div class="card"><h2>📊 Resumo <span class="tag">amostra</span></h2><p>🧸 Pacientes ativos: —<br>🌼 Visitas da semana: —<br>💰 A receber: —</p></div>
+<div class="card"><h2>🧸 Pacientes / Clientes <span class="tag">amostra</span></h2><table><tr><th>Paciente</th><th>Bairro</th><th>Serviço</th></tr><tr><td>Exemplo 🌸</td><td>—</td><td>Curativo</td></tr></table></div>
+<div class="card"><h2>🗓️ Agenda <span class="tag">amostra</span></h2><p>Nenhuma visita de demonstração agendada. 🌼</p></div>
+<div class="card"><h2>💰 Financeiro <span class="tag">amostra</span></h2><p>Entradas, saídas e a receber aparecem aqui na versão completa.</p></div>
+<div class="card"><h2>🧴 Estoque <span class="tag">amostra</span></h2><p>Curativos, luvas, gazes e materiais controlados aqui. 🌷</p></div>
+<div class="card"><h2>📈 Relatórios <span class="tag">amostra</span></h2><p>Visitas por mês, serviços mais pedidos e faturamento.</p></div>
+</div></section>
+</main>
+<nav>
+<button class="on" data-s="inicio" onclick="go('inicio')"><b>🏠</b>Início</button>
+<button data-s="servicos" onclick="go('servicos')"><b>🌸</b>Serviços</button>
+<button data-s="agendar" onclick="go('agendar')"><b>🧸</b>Agendar</button>
+<button data-s="como" onclick="go('como')"><b>🌼</b>Como Funciona</button>
+<button data-s="contato" onclick="go('contato')"><b>📞</b>Contato</button>
+<button data-s="admin" onclick="go('admin')"><b>🔐</b>Administração</button>
+</nav>
+<script>
+function go(id){document.querySelectorAll('.sec').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===id));scrollTo(0,0)}
+function v(id){return document.getElementById(id).value.trim()||'—'}
+function preview(){const msg=`Olá, Enfermeira Selma! 🌸 Quero agendar uma visita.\n\nNome: ${v('nome')}\nWhatsApp: ${v('fone')}\nPaciente: ${v('paciente')}\nServiço: ${v('servico')}\nEndereço: ${v('endereco')}\nQuando: ${v('quando')}\nObservação: ${v('obs')}`;
+document.getElementById('out').innerHTML='<p><b>🧸 Amostra:</b> na versão completa, este pedido cai direto no WhatsApp da Enfermeira Selma. Nada foi enviado nem salvo.</p><pre></pre>';document.querySelector('#out pre').textContent=msg}
+function unlock(){if(document.getElementById('pin').value==='1234'){document.getElementById('pinbox').style.display='none';document.getElementById('panel').style.display='block'}else{document.getElementById('pinerr').textContent='PIN incorreto. Na amostra, use 1234.'}}
+let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
+document.getElementById('install').onclick=async()=>{if(deferred){deferred.prompt()}else{alert('Para instalar a amostra: toque nos três pontinhos do navegador e em "Instalar aplicativo" / "Adicionar à tela inicial". 🧸')}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
